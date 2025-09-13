@@ -1,0 +1,11 @@
+{
+	"name": "lab2",
+	"version": "0.0.1",
+	"description": "CPAN212 lab 2",
+	"main": "index.js",
+	"scripts": {
+		"start": "node index.js"
+	},
+	"author": "Carson Fujita",
+	"license": "GPL-3.0-or-later"
+}

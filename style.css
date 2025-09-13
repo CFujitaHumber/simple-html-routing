@@ -1,0 +1,105 @@
+/**
+* Default to light mode
+*
+*/
+
+:root {
+	--primary-color: mediumblue;
+	--secondary-color: slateblue;
+
+	--text-color: whitesmoke;
+}
+
+a:visited,
+a:link {
+	color: var(--text-color);
+	text-decoration: none;
+	/**no change to link*/
+}
+
+body {
+	position: relative;
+	min-height: 100% !important;
+	padding: 0;
+	margin: 0;
+	/*some browsers man*/
+}
+
+/**colour**/
+header,
+footer {
+	background-color: var(--primary-color);
+	color: var(--text-color);
+}
+
+
+main {
+	padding-top: 5rem !important;
+	min-height: 100vh !important;
+	padding: 2rem;
+	display: block;
+	overflow: auto;
+}
+
+header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 1000;
+	/*Always on top*/
+	padding: 10px;
+}
+
+footer {
+	position: relative;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	padding: 20px;
+	text-align: center;
+}
+
+nav {
+	padding: 5px;
+}
+
+nav ul {
+	display: flex;
+	justify-content: space-around;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+
+	font-size: large;
+}
+
+section {
+	padding: 2rem;
+}
+
+article {
+	padding: 1rem;
+}
+
+.subtitle {
+	color: gray;
+}
+
+.container {
+	display: flex;
+	justify-content: center;
+	width: 100%;
+}
+
+.hgroup {
+	display: flex;
+	flex-direction: column;
+}
+
+.welcome {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 5rem;
+}
